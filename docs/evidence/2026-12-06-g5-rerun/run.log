@@ -1,0 +1,270 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  rhetoric-persuasion: judging quality -------------------------------- 0:01:54
+------------------- Half-Blood Prince -- Evaluation Report --------------------
+chemistry-titration -- Principles of Quantitative Analysis (Chemistry Textbook)
++-----------------------------------------------------------------------------+
+| Metric            | Score | Status | Justification                          |
+|-------------------+-------+--------+----------------------------------------|
+| Voice Consistency |  4/5  |  PASS  | “Slowly? Only near the end” and “No    |
+|                   |       |        | pipetted aliquot, no concentration”    |
+|                   |       |        | are terse, dry, and authoritative. The |
+|                   |       |        | longer procedural instructions sound   |
+|                   |       |        | more like a competent laboratory       |
+|                   |       |        | instructor than unmistakably sardonic  |
+|                   |       |        | marginalia.                            |
+|-------------------+-------+--------+----------------------------------------|
+| Relevance         |  5/5  |  PASS  | Every anchor quotes the passage        |
+|                   |       |        | accurately. The notes directly address |
+|                   |       |        | addition speed, endpoint persistence,  |
+|                   |       |        | volume recording, averaging, and the   |
+|                   |       |        | missing acid aliquot.                  |
+|-------------------+-------+--------+----------------------------------------|
+| Insight Depth     |  4/5  |  PASS  | Excluding the overshot rough trial,    |
+|                   |       |        | recording both burette readings, and   |
+|                   |       |        | identifying the missing aliquot add    |
+|                   |       |        | substantial practical value. However,  |
+|                   |       |        | pink assumes a particular indicator;   |
+|                   |       |        | 30 seconds and 0.10 mL are             |
+|                   |       |        | protocol-dependent criteria presented  |
+|                   |       |        | too categorically. The deliberate      |
+|                   |       |        | overshoot's diagnostic value is used   |
+|                   |       |        | but not explained.                     |
+|-------------------+-------+--------+----------------------------------------|
+| Variety           |  3/5  |  PASS  | The set functionally mixes a shortcut, |
+|                   |       |        | endpoint clarification, recording      |
+|                   |       |        | warning, and corrections. However, the |
+|                   |       |        | aliquot objection is a correction      |
+|                   |       |        | rather than a “doodle_note,” and no    |
+|                   |       |        | distinct insight annotation develops   |
+|                   |       |        | why deliberate overshooting helps      |
+|                   |       |        | bracket the endpoint. Five different   |
+|                   |       |        | labels overstate the actual variety.   |
+|-------------------+-------+--------+----------------------------------------|
+| Density           |  4/5  |  PASS  | Five annotations fit the ideal range   |
+|                   |       |        | of 3–6 and cover distinct issues       |
+|                   |       |        | without substantial repetition. Full   |
+|                   |       |        | marks are withheld because the         |
+|                   |       |        | bracketing rationale remains           |
+|                   |       |        | undeveloped and a useful visual or     |
+|                   |       |        | swirling detail is absent.             |
++-----------------------------------------------------------------------------+
+  Annotations generated: 5  |  Overall: 4.00/5  |  Grade: B
+
+         cooking-omelette -- The Weeknight Kitchen (Cooking / Recipe)          
++-----------------------------------------------------------------------------+
+| Metric            | Score | Status | Justification                          |
+|-------------------+-------+--------+----------------------------------------|
+| Voice Consistency |  4/5  |  PASS  | Consistently terse and sardonic:       |
+|                   |       |        | “‘Just combined’ is for muffins” and   |
+|                   |       |        | “The only line here worth anything”    |
+|                   |       |        | sound like pointed marginalia. The     |
+|                   |       |        | expertise is too routine to earn a 5.  |
+|-------------------+-------+--------+----------------------------------------|
+| Relevance         |  5/5  |  PASS  | Every note targets an exact passage    |
+|                   |       |        | fragment: beating, omitted seasoning,  |
+|                   |       |        | butter readiness, glossy doneness, and |
+|                   |       |        | folding. The salt note attaches        |
+|                   |       |        | appropriately to the initial egg       |
+|                   |       |        | preparation.                           |
+|-------------------+-------+--------+----------------------------------------|
+| Insight Depth     |  3/5  |  FAIL  | Removing white streaks, watching       |
+|                   |       |        | butter foam, and accounting for        |
+|                   |       |        | carryover cooking add practical value. |
+|                   |       |        | However, most advice is basic; the     |
+|                   |       |        | French folding distinction prioritizes |
+|                   |       |        | style over improving this recipe. The  |
+|                   |       |        | set misses the heat correction         |
+|                   |       |        | highlighted in the reviewer notes.     |
+|-------------------+-------+--------+----------------------------------------|
+| Variety           |  3/5  |  PASS  | The subjects vary, but the five labels |
+|                   |       |        | exaggerate the functional variety. The |
+|                   |       |        | butter cue is an improvement rather    |
+|                   |       |        | than an invention, and the folding     |
+|                   |       |        | remark reads as another correction     |
+|                   |       |        | rather than a doodle note. Expected    |
+|                   |       |        | improvement and shortcut types are     |
+|                   |       |        | absent.                                |
+|-------------------+-------+--------+----------------------------------------|
+| Density           |  4/5  |  PASS  | Five brief annotations fit the stated  |
+|                   |       |        | 2–5 range, although they crowd a short |
+|                   |       |        | passage somewhat. The folding          |
+|                   |       |        | distinction is expendable, while the   |
+|                   |       |        | more consequential heat issue remains  |
+|                   |       |        | unaddressed.                           |
++-----------------------------------------------------------------------------+
+  Annotations generated: 5  |  Overall: 3.80/5  |  Grade: B
+
+     philosophy-certainty -- On the Foundations of Certainty (Philosophy)      
++-----------------------------------------------------------------------------+
+| Metric            | Score | Status | Justification                          |
+|-------------------+-------+--------+----------------------------------------|
+| Voice Consistency |  4/5  |  PASS  | Terse, dry, and sardonic: 'Omitted     |
+|                   |       |        | here' and 'the skeptic has nothing to  |
+|                   |       |        | collect' sound like marginalia. 'This  |
+|                   |       |        | is where it collapses' substitutes     |
+|                   |       |        | theatrical certainty for the persona's |
+|                   |       |        | precision.                             |
+|-------------------+-------+--------+----------------------------------------|
+| Relevance         |  4/5  |  PASS  | All anchors quote the passage          |
+|                   |       |        | accurately. However, the 'I'           |
+|                   |       |        | correction targets an unstated cogito, |
+|                   |       |        | and the God objection assumes a        |
+|                   |       |        | specifically Cartesian reconstruction  |
+|                   |       |        | that the passage does not explicitly   |
+|                   |       |        | endorse.                               |
+|-------------------+-------+--------+----------------------------------------|
+| Insight Depth     |  4/5  |  PASS  | The certainty–knowledge distinction,   |
+|                   |       |        | Lichtenberg objection, and Cartesian   |
+|                   |       |        | circle add substantive expert value.   |
+|                   |       |        | Some claims overreach: rejecting       |
+|                   |       |        | infallibility does not dispose of      |
+|                   |       |        | skepticism, and calling reconstruction |
+|                   |       |        | a collapse prejudges the argument.     |
+|-------------------+-------+--------+----------------------------------------|
+| Variety           |  4/5  |  PASS  | Two insights, one correction, and one  |
+|                   |       |        | warning provide a useful spread. No    |
+|                   |       |        | invention is needed, though the        |
+|                   |       |        | correction partly imports its target   |
+|                   |       |        | rather than correcting an explicit     |
+|                   |       |        | claim.                                 |
+|-------------------+-------+--------+----------------------------------------|
+| Density           |  4/5  |  PASS  | Four compact annotations fit the ideal |
+|                   |       |        | range and address distinct issues. The |
+|                   |       |        | imported arithmetic and God            |
+|                   |       |        | discussions slightly crowd a short,    |
+|                   |       |        | general passage, preventing a perfect  |
+|                   |       |        | fit.                                   |
++-----------------------------------------------------------------------------+
+  Annotations generated: 4  |  Overall: 4.00/5  |  Grade: B
+
+   physics-newton -- Classical Mechanics: A First Course (Physics Textbook)    
++-----------------------------------------------------------------------------+
+| Metric            | Score | Status | Justification                          |
+|-------------------+-------+--------+----------------------------------------|
+| Voice Consistency |  4/5  |  PASS  | Terse, dry, and authoritative          |
+|                   |       |        | throughout. “Write it down” and “every |
+|                   |       |        | horse-and-cart problem goes wrong”     |
+|                   |       |        | convey impatience effectively. Some    |
+|                   |       |        | explanatory phrasing is conventional   |
+|                   |       |        | rather than distinctively sardonic.    |
+|-------------------+-------+--------+----------------------------------------|
+| Relevance         |  5/5  |  PASS  | Every anchor quotes the passage        |
+|                   |       |        | accurately. The inertial-frame         |
+|                   |       |        | qualification, mass clarification,     |
+|                   |       |        | net-force correction, different-body   |
+|                   |       |        | warning, and electromagnetic exception |
+|                   |       |        | each directly address the attached     |
+|                   |       |        | claim.                                 |
+|-------------------+-------+--------+----------------------------------------|
+| Insight Depth     |  4/5  |  PASS  | The first law’s role in identifying    |
+|                   |       |        | inertial frames and the field-momentum |
+|                   |       |        | exception add substantial expert       |
+|                   |       |        | value. However, F = dp/dt is asserted  |
+|                   |       |        | without explaining its scope;          |
+|                   |       |        | variable-mass systems require          |
+|                   |       |        | momentum-flux care. “Never cancel”     |
+|                   |       |        | also needs qualification: the pair     |
+|                   |       |        | cancels when summing forces over both  |
+|                   |       |        | bodies, not on either body             |
+|                   |       |        | individually.                          |
+|-------------------+-------+--------+----------------------------------------|
+| Variety           |  3/5  |  PASS  | The set offers qualifications, a       |
+|                   |       |        | clarification, a correction, and a     |
+|                   |       |        | misconception warning, but its         |
+|                   |       |        | functional range is narrower than five |
+|                   |       |        | labels suggest. “Doodle_note” contains |
+|                   |       |        | no doodle, and three labels fall       |
+|                   |       |        | outside the expected types. No         |
+|                   |       |        | substantive shortcut or invention      |
+|                   |       |        | appears.                               |
+|-------------------+-------+--------+----------------------------------------|
+| Density           |  4/5  |  PASS  | Five annotations fit the ideal range   |
+|                   |       |        | and cover the passage’s main           |
+|                   |       |        | conceptual traps. The mass             |
+|                   |       |        | clarification adds relatively little,  |
+|                   |       |        | while the moving-charge exception is   |
+|                   |       |        | an advanced aside; both slightly       |
+|                   |       |        | weaken the claim that every note earns |
+|                   |       |        | its space.                             |
++-----------------------------------------------------------------------------+
+  Annotations generated: 5  |  Overall: 4.00/5  |  Grade: B
+
+    rhetoric-persuasion -- The Art of Persuasion (Rhetoric / Writing Guide)    
++-----------------------------------------------------------------------------+
+| Metric            | Score | Status | Justification                          |
+|-------------------+-------+--------+----------------------------------------|
+| Voice Consistency |  4/5  |  PASS  | Terse, dry, and convincingly           |
+|                   |       |        | impatient. 'Ten answers to a question  |
+|                   |       |        | nobody asked' delivers effective       |
+|                   |       |        | sardonic compression, while 'If you    |
+|                   |       |        | can't, you aren't ready' sounds like a |
+|                   |       |        | seasoned coach. The explanatory third  |
+|                   |       |        | annotation is less distinctive.        |
+|-------------------+-------+--------+----------------------------------------|
+| Relevance         |  5/5  |  PASS  | Every anchor quotes the passage        |
+|                   |       |        | accurately. The                        |
+|                   |       |        | strongest-versus-likeliest             |
+|                   |       |        | distinction, evidence-piling           |
+|                   |       |        | criticism, explanation of lost trust,  |
+|                   |       |        | and preparation drill each directly    |
+|                   |       |        | engage the attached wording.           |
+|-------------------+-------+--------+----------------------------------------|
+| Insight Depth     |  3/5  |  FAIL  | Distinguishing the strongest objection |
+|                   |       |        | from the likeliest adds value, but     |
+|                   |       |        | 'The likely one is usually the easy    |
+|                   |       |        | one' is unsupported and discounts      |
+|                   |       |        | audience-specific concerns. The        |
+|                   |       |        | opponent-question drill is useful; the |
+|                   |       |        | middle two notes mostly rephrase the   |
+|                   |       |        | passage's account of avoidance and     |
+|                   |       |        | distrust.                              |
+|-------------------+-------+--------+----------------------------------------|
+| Variety           |  3/5  |  PASS  | Warning, insight, and a practical      |
+|                   |       |        | drill provide three functional modes,  |
+|                   |       |        | though two notes are insights.         |
+|                   |       |        | 'Invention' falls outside the expected |
+|                   |       |        | types; the drill would fit             |
+|                   |       |        | 'improvement.' The spread is adequate  |
+|                   |       |        | rather than precisely matched.         |
+|-------------------+-------+--------+----------------------------------------|
+| Density           |  4/5  |  PASS  | Four annotations fall within the ideal |
+|                   |       |        | range of two to four. However, the     |
+|                   |       |        | evidence-piling and                    |
+|                   |       |        | silence-as-concession notes overlap    |
+|                   |       |        | substantially; combining them would    |
+|                   |       |        | give this short passage more           |
+|                   |       |        | economical marginalia.                 |
++-----------------------------------------------------------------------------+
+  Annotations generated: 4  |  Overall: 3.80/5  |  Grade: B
+
+                                    Summary                                    
++-----------------------------------------------------------------------------+
+|            |            |         # |         |       |  Metrics   |        |
+| Test Case  | Genre      | Annotati… | Overall | Grade |   Passed   | Result |
+|------------+------------+-----------+---------+-------+------------+--------|
+| chemistry… | Chemistry  |         5 |    4.00 |   B   |    5/5     |  PASS  |
+|            | Textbook   |           |         |       |            |        |
+| cooking-o… | Cooking /  |         5 |    3.80 |   B   |    4/5     |  FAIL  |
+|            | Recipe     |           |         |       |            |        |
+| philosoph… | Philosophy |         4 |    4.00 |   B   |    5/5     |  PASS  |
+| physics-n… | Physics    |         5 |    4.00 |   B   |    5/5     |  PASS  |
+|            | Textbook   |           |         |       |            |        |
+| rhetoric-… | Rhetoric / |         4 |    3.80 |   B   |    4/5     |  FAIL  |
+|            | Writing    |           |         |       |            |        |
+|            | Guide      |           |         |       |            |        |
++-----------------------------------------------------------------------------+
+               Average Score by Metric                
++----------------------------------------------------+
+| Metric            | Avg Score | Threshold | Status |
+|-------------------+-----------+-----------+--------|
+| Voice Consistency |      4.00 |       3.5 |  PASS  |
+| Relevance         |      4.80 |       4.0 |  PASS  |
+| Insight Depth     |      3.60 |       3.5 |  PASS  |
+| Variety           |      3.20 |       3.0 |  PASS  |
+| Density           |      4.00 |       3.5 |  PASS  |
++----------------------------------------------------+
++-----------------------------------------------------------------------------+
+| Overall average score: 3.92/5   Overall grade: B   Result: FAIL             |
++-----------------------------------------------------------------------------+
+Wrote raw results to docs\evidence\2026-12-06-g5-rerun\eval-result.json
+exit=1

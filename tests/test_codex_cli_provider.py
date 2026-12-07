@@ -40,10 +40,10 @@ def _fake_run(messages: list[str | None], calls: list[dict[str, Any]]) -> Any:
     def run(cmd: list[str], **kwargs: Any) -> subprocess.CompletedProcess[str]:
         last = Path(cmd[cmd.index("--output-last-message") + 1])
         schema = Path(cmd[cmd.index("--output-schema") + 1])
-        calls.append({"cmd": cmd, "schema": json.loads(schema.read_text()), **kwargs})
+        calls.append({"cmd": cmd, "schema": json.loads(schema.read_text(encoding="utf-8")), **kwargs})
         message = messages.pop(0)
         if message is not None:
-            last.write_text(message)
+            last.write_text(message, encoding="utf-8")  # Codex writes UTF-8
         events = json.dumps(
             {"type": "turn.completed", "usage": {"input_tokens": 70, "output_tokens": 30}}
         )
@@ -73,9 +73,27 @@ def test_parses_last_message_read_only_with_closed_stdin(
     cmd = calls[0]["cmd"]
     assert cmd[cmd.index("-s") + 1] == "read-only"
     assert "-m" not in cmd  # "default" defers to the user's Codex config
-    assert calls[0]["stdin"] is subprocess.DEVNULL
+    # The prompt goes on stdin ("-"), never in argv: on Windows `codex` is an npm .CMD shim,
+    # and cmd.exe cuts a batch argument at the first newline, so the judge saw only line 1
+    # (measured 2026-12-06: every G5 score came back 1/5, "the marginalia are missing").
+    assert cmd[-1] == "-"
+    assert calls[0]["input"] == "system\n\npage text"
+    assert calls[0]["encoding"] == "utf-8"
     assert calls[0]["schema"] == {"type": "object", "additionalProperties": False}
-    assert cmd[-1] == "system\n\npage text"
+
+
+def test_non_ascii_message_round_trips(
+    provider: CodexCliProvider, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    note = {**_NOTE, "content": "CO₂ dissolves — pink fades."}
+    monkeypatch.setattr(
+        codex_cli.subprocess, "run", _fake_run([json.dumps({"annotations": [note]}, ensure_ascii=False)], [])
+    )
+
+    result = provider.complete(_request())
+
+    assert isinstance(result.parsed, RecordAnnotations)
+    assert result.parsed.annotations[0].content == "CO₂ dissolves — pink fades."
 
 
 def test_explicit_model_is_passed(
