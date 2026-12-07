@@ -93,6 +93,7 @@ class ClaudeCliProvider:
                     input=request.user_prompt,
                     capture_output=True,
                     text=True,
+                    encoding="utf-8",  # Windows defaults to cp1252: "CO₂" came back as "COâ‚‚"
                     timeout=self._timeout_seconds,
                     cwd=workdir,
                     check=False,

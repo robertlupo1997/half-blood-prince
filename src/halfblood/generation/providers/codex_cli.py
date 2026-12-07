@@ -5,8 +5,10 @@ message to a JSON Schema. Like ``claude-cli``, the CLI owns its own
 authentication (a ChatGPT sign-in is enough), so this adapter never sees a
 credential. Its main use is an independent, non-Anthropic eval judge.
 
-The CLI runs in a read-only sandbox, from an empty temporary directory, with
-stdin closed (``codex exec`` otherwise waits on stdin under a non-tty driver).
+The CLI runs in a read-only sandbox, from an empty temporary directory. The
+prompt goes on stdin (``codex exec -``), which then closes, never in argv: on
+Windows ``codex`` is an npm ``.CMD`` shim, and cmd.exe cuts a batch argument at
+the first newline (measured 2026-12-06). All text is UTF-8.
 As with every adapter, the payload is re-validated locally.
 """
 
@@ -95,19 +97,21 @@ class CodexCliProvider:
         ]
         if request.model and request.model != DEFAULT_CODEX_CLI_MODEL:
             command += ["-m", request.model]
-        prompt = f"{request.system_prompt}\n\n{request.user_prompt}"
-        return [*command, prompt]
+        return [*command, "-"]
 
     def _run_once(self, request: GenerationRequest) -> tuple[str, GenerationUsage]:
         with tempfile.TemporaryDirectory(prefix="halfblood-codex-") as tmp:
             workdir = Path(tmp)
-            (workdir / "schema.json").write_text(json.dumps(dict(request.schema)))
+            (workdir / "schema.json").write_text(
+                json.dumps(dict(request.schema)), encoding="utf-8"
+            )
             try:
                 completed = subprocess.run(
                     self._command(request, workdir),
-                    stdin=subprocess.DEVNULL,
+                    input=f"{request.system_prompt}\n\n{request.user_prompt}",
                     capture_output=True,
                     text=True,
+                    encoding="utf-8",
                     timeout=self._timeout_seconds,
                     cwd=workdir,
                     check=False,
@@ -117,7 +121,7 @@ class CodexCliProvider:
                     f"codex-cli timed out after {self._timeout_seconds:.0f}s"
                 ) from exc
             last = workdir / "last.json"
-            message = last.read_text() if last.exists() else ""
+            message = last.read_text(encoding="utf-8") if last.exists() else ""
         if completed.returncode != 0 or not message.strip():
             detail = (completed.stderr or completed.stdout).strip()[-300:]
             raise ProviderTransientError(
