@@ -1,0 +1,396 @@
+{
+  "run": {
+    "generator": {
+      "provider": "claude-cli",
+      "model": "opus"
+    },
+    "judge": {
+      "provider": "codex-cli",
+      "model": "default"
+    },
+    "self_judged": false
+  },
+  "results": [
+    {
+      "id": "chemistry-titration",
+      "title": "Principles of Quantitative Analysis",
+      "genre": "Chemistry Textbook",
+      "generation_error": null,
+      "annotation_count": 5,
+      "overall_score": 4.0,
+      "grade": "B",
+      "all_passed": true,
+      "scores": [
+        {
+          "metric": "voice_consistency",
+          "score": 4.0,
+          "passed": true,
+          "justification": "\u201cSlowly? Only near the end\u201d and \u201cNo pipetted aliquot, no concentration\u201d are terse, dry, and authoritative. The longer procedural instructions sound more like a competent laboratory instructor than unmistakably sardonic marginalia."
+        },
+        {
+          "metric": "relevance",
+          "score": 5.0,
+          "passed": true,
+          "justification": "Every anchor quotes the passage accurately. The notes directly address addition speed, endpoint persistence, volume recording, averaging, and the missing acid aliquot."
+        },
+        {
+          "metric": "insight_depth",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Excluding the overshot rough trial, recording both burette readings, and identifying the missing aliquot add substantial practical value. However, pink assumes a particular indicator; 30 seconds and 0.10 mL are protocol-dependent criteria presented too categorically. The deliberate overshoot's diagnostic value is used but not explained."
+        },
+        {
+          "metric": "variety",
+          "score": 3.0,
+          "passed": true,
+          "justification": "The set functionally mixes a shortcut, endpoint clarification, recording warning, and corrections. However, the aliquot objection is a correction rather than a \u201cdoodle_note,\u201d and no distinct insight annotation develops why deliberate overshooting helps bracket the endpoint. Five different labels overstate the actual variety."
+        },
+        {
+          "metric": "density",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Five annotations fit the ideal range of 3\u20136 and cover distinct issues without substantial repetition. Full marks are withheld because the bracketing rationale remains undeveloped and a useful visual or swirling detail is absent."
+        }
+      ],
+      "annotations": [
+        {
+          "target_text": "slowly add standardized base from the burette",
+          "annotation_type": "shortcut",
+          "content": "Slowly? Only near the end. Run fast to within a mL of the rough value, then go dropwise.",
+          "confidence": 0.9,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "first permanent color change",
+          "annotation_type": "improvement",
+          "content": "\"Permanent\" means it holds about 30 s with swirling. Pink that fades was never the endpoint.",
+          "confidence": 0.85,
+          "position": "between_lines"
+        },
+        {
+          "target_text": "Record the volume of titrant used.",
+          "annotation_type": "warning",
+          "content": "Record initial AND final readings at the meniscus, to 0.01 mL. Writing down only the difference hides mistakes.",
+          "confidence": 0.85,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "then average your results",
+          "annotation_type": "correction",
+          "content": "Leave the overshot rough trial out of the average. Average only concordant titres, within 0.10 mL of each other.",
+          "confidence": 0.9,
+          "position": "margin_left"
+        },
+        {
+          "target_text": "To determine the concentration of an unknown acid",
+          "annotation_type": "doodle_note",
+          "content": "Of what volume of acid? No pipetted aliquot, no concentration.",
+          "confidence": 0.8,
+          "position": "margin_left"
+        }
+      ]
+    },
+    {
+      "id": "cooking-omelette",
+      "title": "The Weeknight Kitchen",
+      "genre": "Cooking / Recipe",
+      "generation_error": null,
+      "annotation_count": 5,
+      "overall_score": 3.8,
+      "grade": "B",
+      "all_passed": false,
+      "scores": [
+        {
+          "metric": "voice_consistency",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Consistently terse and sardonic: \u201c\u2018Just combined\u2019 is for muffins\u201d and \u201cThe only line here worth anything\u201d sound like pointed marginalia. The expertise is too routine to earn a 5."
+        },
+        {
+          "metric": "relevance",
+          "score": 5.0,
+          "passed": true,
+          "justification": "Every note targets an exact passage fragment: beating, omitted seasoning, butter readiness, glossy doneness, and folding. The salt note attaches appropriately to the initial egg preparation."
+        },
+        {
+          "metric": "insight_depth",
+          "score": 3.0,
+          "passed": false,
+          "justification": "Removing white streaks, watching butter foam, and accounting for carryover cooking add practical value. However, most advice is basic; the French folding distinction prioritizes style over improving this recipe. The set misses the heat correction highlighted in the reviewer notes."
+        },
+        {
+          "metric": "variety",
+          "score": 3.0,
+          "passed": true,
+          "justification": "The subjects vary, but the five labels exaggerate the functional variety. The butter cue is an improvement rather than an invention, and the folding remark reads as another correction rather than a doodle note. Expected improvement and shortcut types are absent."
+        },
+        {
+          "metric": "density",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Five brief annotations fit the stated 2\u20135 range, although they crowd a short passage somewhat. The folding distinction is expendable, while the more consequential heat issue remains unaddressed."
+        }
+      ],
+      "annotations": [
+        {
+          "target_text": "whisk until just combined",
+          "annotation_type": "correction",
+          "content": "No. Beat until no white streaks are left. 'Just combined' is for muffins.",
+          "confidence": 0.8,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "Crack three eggs into a bowl",
+          "annotation_type": "warning",
+          "content": "Salt. Not one word about salt. Add a pinch now, before the pan.",
+          "confidence": 0.95,
+          "position": "margin_left"
+        },
+        {
+          "target_text": "Melt a knob of butter in a nonstick pan over medium heat.",
+          "annotation_type": "invention",
+          "content": "My cue: eggs go in when the foam dies down. Before it browns.",
+          "confidence": 0.85,
+          "position": "between_lines"
+        },
+        {
+          "target_text": "mostly set but still glossy on top",
+          "annotation_type": "insight",
+          "content": "The only line here worth anything. It keeps cooking on the plate, so pull it early.",
+          "confidence": 0.9,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "fold the omelette in half",
+          "annotation_type": "doodle_note",
+          "content": "Half is diner style. A French omelette gets rolled in thirds.",
+          "confidence": 0.7,
+          "position": "margin_right"
+        }
+      ]
+    },
+    {
+      "id": "philosophy-certainty",
+      "title": "On the Foundations of Certainty",
+      "genre": "Philosophy",
+      "generation_error": null,
+      "annotation_count": 4,
+      "overall_score": 4.0,
+      "grade": "B",
+      "all_passed": true,
+      "scores": [
+        {
+          "metric": "voice_consistency",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Terse, dry, and sardonic: 'Omitted here' and 'the skeptic has nothing to collect' sound like marginalia. 'This is where it collapses' substitutes theatrical certainty for the persona's precision."
+        },
+        {
+          "metric": "relevance",
+          "score": 4.0,
+          "passed": true,
+          "justification": "All anchors quote the passage accurately. However, the 'I' correction targets an unstated cogito, and the God objection assumes a specifically Cartesian reconstruction that the passage does not explicitly endorse."
+        },
+        {
+          "metric": "insight_depth",
+          "score": 4.0,
+          "passed": true,
+          "justification": "The certainty\u2013knowledge distinction, Lichtenberg objection, and Cartesian circle add substantive expert value. Some claims overreach: rejecting infallibility does not dispose of skepticism, and calling reconstruction a collapse prejudges the argument."
+        },
+        {
+          "metric": "variety",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Two insights, one correction, and one warning provide a useful spread. No invention is needed, though the correction partly imports its target rather than correcting an explicit claim."
+        },
+        {
+          "metric": "density",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Four compact annotations fit the ideal range and address distinct issues. The imported arithmetic and God discussions slightly crowd a short, general passage, preventing a perfect fit."
+        }
+      ],
+      "annotations": [
+        {
+          "target_text": "everything we perceive through the senses could, in principle, be an elaborate deception",
+          "annotation_type": "insight",
+          "content": "The senses are the easy part; the dream argument handles them. The demon matters because it also corrupts arithmetic. Omitted here.",
+          "confidence": 0.8,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "can any knowledge be considered truly secure?",
+          "annotation_type": "insight",
+          "content": "'Truly secure' quietly makes certainty the price of knowledge. Refuse that, and the skeptic has nothing to collect.",
+          "confidence": 0.85,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "even the deceived mind cannot deny it",
+          "annotation_type": "correction",
+          "content": "What can't be denied is that thinking occurs. That there's an 'I' doing it is assumed, not proved (Lichtenberg).",
+          "confidence": 0.75,
+          "position": "between_lines"
+        },
+        {
+          "target_text": "rebuilt piece by piece",
+          "annotation_type": "warning",
+          "content": "This is where it collapses. One foothold supports nothing until God is brought in, and then the Cartesian circle awaits.",
+          "confidence": 0.8,
+          "position": "margin_right"
+        }
+      ]
+    },
+    {
+      "id": "physics-newton",
+      "title": "Classical Mechanics: A First Course",
+      "genre": "Physics Textbook",
+      "generation_error": null,
+      "annotation_count": 5,
+      "overall_score": 4.0,
+      "grade": "B",
+      "all_passed": true,
+      "scores": [
+        {
+          "metric": "voice_consistency",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Terse, dry, and authoritative throughout. \u201cWrite it down\u201d and \u201cevery horse-and-cart problem goes wrong\u201d convey impatience effectively. Some explanatory phrasing is conventional rather than distinctively sardonic."
+        },
+        {
+          "metric": "relevance",
+          "score": 5.0,
+          "passed": true,
+          "justification": "Every anchor quotes the passage accurately. The inertial-frame qualification, mass clarification, net-force correction, different-body warning, and electromagnetic exception each directly address the attached claim."
+        },
+        {
+          "metric": "insight_depth",
+          "score": 4.0,
+          "passed": true,
+          "justification": "The first law\u2019s role in identifying inertial frames and the field-momentum exception add substantial expert value. However, F = dp/dt is asserted without explaining its scope; variable-mass systems require momentum-flux care. \u201cNever cancel\u201d also needs qualification: the pair cancels when summing forces over both bodies, not on either body individually."
+        },
+        {
+          "metric": "variety",
+          "score": 3.0,
+          "passed": true,
+          "justification": "The set offers qualifications, a clarification, a correction, and a misconception warning, but its functional range is narrower than five labels suggest. \u201cDoodle_note\u201d contains no doodle, and three labels fall outside the expected types. No substantive shortcut or invention appears."
+        },
+        {
+          "metric": "density",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Five annotations fit the ideal range and cover the passage\u2019s main conceptual traps. The mass clarification adds relatively little, while the moving-charge exception is an advanced aside; both slightly weaken the claim that every note earns its space."
+        }
+      ],
+      "annotations": [
+        {
+          "target_text": "An object at rest remains at rest, and an object in motion continues at constant velocity",
+          "annotation_type": "insight",
+          "content": "True only in an inertial frame. The first law is really the definition of one, which is the only reason it isn't just a special case of the second.",
+          "confidence": 0.9,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "depends on the object's mass",
+          "annotation_type": "improvement",
+          "content": "\"Depends on\" undersells it. Mass is how inertia gets measured. They're the same quantity.",
+          "confidence": 0.85,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "When a force is applied, the resulting acceleration",
+          "annotation_type": "correction",
+          "content": "Should be *net* force, as it already says in the first sentence. Better still: F = dp/dt. Write it down.",
+          "confidence": 0.9,
+          "position": "between_lines"
+        },
+        {
+          "target_text": "exerted by the second body on the first",
+          "annotation_type": "warning",
+          "content": "The pair acts on different bodies, so the two forces never cancel. Mix this up and every horse-and-cart problem goes wrong.",
+          "confidence": 0.95,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "equal and opposite reaction force",
+          "annotation_type": "doodle_note",
+          "content": "Fails for moving charges. Fields carry the missing momentum.",
+          "confidence": 0.8,
+          "position": "margin_left"
+        }
+      ]
+    },
+    {
+      "id": "rhetoric-persuasion",
+      "title": "The Art of Persuasion",
+      "genre": "Rhetoric / Writing Guide",
+      "generation_error": null,
+      "annotation_count": 4,
+      "overall_score": 3.8,
+      "grade": "B",
+      "all_passed": false,
+      "scores": [
+        {
+          "metric": "voice_consistency",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Terse, dry, and convincingly impatient. 'Ten answers to a question nobody asked' delivers effective sardonic compression, while 'If you can't, you aren't ready' sounds like a seasoned coach. The explanatory third annotation is less distinctive."
+        },
+        {
+          "metric": "relevance",
+          "score": 5.0,
+          "passed": true,
+          "justification": "Every anchor quotes the passage accurately. The strongest-versus-likeliest distinction, evidence-piling criticism, explanation of lost trust, and preparation drill each directly engage the attached wording."
+        },
+        {
+          "metric": "insight_depth",
+          "score": 3.0,
+          "passed": false,
+          "justification": "Distinguishing the strongest objection from the likeliest adds value, but 'The likely one is usually the easy one' is unsupported and discounts audience-specific concerns. The opponent-question drill is useful; the middle two notes mostly rephrase the passage's account of avoidance and distrust."
+        },
+        {
+          "metric": "variety",
+          "score": 3.0,
+          "passed": true,
+          "justification": "Warning, insight, and a practical drill provide three functional modes, though two notes are insights. 'Invention' falls outside the expected types; the drill would fit 'improvement.' The spread is adequate rather than precisely matched."
+        },
+        {
+          "metric": "density",
+          "score": 4.0,
+          "passed": true,
+          "justification": "Four annotations fall within the ideal range of two to four. However, the evidence-piling and silence-as-concession notes overlap substantially; combining them would give this short passage more economical marginalia."
+        }
+      ],
+      "annotations": [
+        {
+          "target_text": "the strongest objection your audience is likely to raise",
+          "annotation_type": "warning",
+          "content": "Strongest and most likely aren't always the same objection. Answer the strongest. The likely one is usually the easy one.",
+          "confidence": 0.8,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "assuming that stacking more evidence will overwhelm any doubt",
+          "annotation_type": "insight",
+          "content": "Ten answers to a question nobody asked. Piling on evidence just shows you're avoiding the objection.",
+          "confidence": 0.85,
+          "position": "margin_right"
+        },
+        {
+          "target_text": "trusts the entire argument less",
+          "annotation_type": "insight",
+          "content": "Because silence reads as concession. They assume you dodged it because you can't answer it.",
+          "confidence": 0.85,
+          "position": "margin_left"
+        },
+        {
+          "target_text": "closes by addressing",
+          "annotation_type": "invention",
+          "content": "My drill: write your opponent's first question before your first sentence. If you can't, you aren't ready.",
+          "confidence": 0.75,
+          "position": "between_lines"
+        }
+      ]
+    }
+  ]
+}
