@@ -66,14 +66,19 @@ def _check_path(raw_path: Any) -> str | None:
     if protected_reason is not None:
         return protected_reason
 
-    allowed_roots = (
+    workspace_roots = (
         workspace / "tests",
         workspace / ".superpowers",
         workspace / "docs",
         workspace / "thoughts",
-        Path("/tmp").resolve(),
     )
-    if any(_is_under(path, root) for root in allowed_roots):
+    if any(_is_under(path, root) for root in workspace_roots):
+        return None
+    # Checked before /tmp so a checkout that itself lives under /tmp does not
+    # open every repository file to the driver.
+    if _is_under(path, workspace):
+        return "path outside driver scope"
+    if _is_under(path, Path("/tmp").resolve()):
         return None
     return "path outside driver scope"
 

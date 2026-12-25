@@ -1,5 +1,9 @@
 # Half-Blood Prince
 
+An LLM writes handwritten margin notes into any PDF or EPUB, in a
+persona's voice, and the tool refuses to draw any note it can't tie to
+one exact quote on the page. Every refusal is listed in a run report.
+
 Quoted evidence, placed on a document — or an explicit refusal.
 
 <p align="center">
@@ -248,6 +252,20 @@ alignment.
 
 [Riddle](https://github.com/MaximeRivest/riddle) and the
 "Half-Blood Prince" story inspired the persona-and-marginalia demo.
+
+## How this was built
+
+This project was built by directing AI coding agents (Claude Code, with
+OpenAI Codex as an independent reviewer and judge), not by writing the
+code by hand. The owner's part was the specification, the evidence rules
+and the definition of done in [`GATES.md`](GATES.md). The other
+upper-case files at the root (`AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`,
+`LESSONS.md`, `HBP-STATE-OX.md`, `HBP-ROADMAP-OX.md`,
+`MARKET-FINDINGS.md`) and `thoughts/` are the agents' dated working
+notes, kept in the open on purpose. They record the project's history,
+including failures that were later fixed, so read them as a log rather
+than as the current state. The current state is this README, the gates
+and the tests.
 
 ## License and example sources
 
